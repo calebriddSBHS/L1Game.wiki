@@ -1,17 +1,17 @@
-# what is the game?
+# What is the game?
 Apple Baskets-
-the aim of the game is to catch as many falling apples as possible
+The aim of the game is to catch as many falling apples as possible.
 
-# how do you win/lose?
-when the timer of 60 seconds runs out you score is displayed on the screen
-rotten apples also fall from the sky, these are bad and will cost you a life if you catch one in your basket
-you have three lives, if you use all your lives the game ends
+# How do you win/lose?
+When the timer of 60 seconds runs out you score is displayed on the screen.
+Rotten apples also fall from the sky, these are bad and will cost you a life if you catch one in your basket.
+You have three lives, if you use all your lives the game ends.
 
 # what keys are used to play?
-← & → arrow keys
+← & → arrow keys.
 
-# what variables, constants, and functions are used?
-## variables--
+# What variables, constants, and functions are used?
+## Variables--
 playerXpos
 playerXspeed
 appleYpos
@@ -19,12 +19,12 @@ appleYspeed
 rottenYpos
 rottenYspeed
 
-## constants--
+## Constants--
 playerSize
 appleSize
 rottenSize
 
-## functions--
+## Functions--
 ### Mainloop
 if gameRun is true then run all functions inside it
 if gameRun is false then display endgame score
